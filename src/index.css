@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-[#e0e0e0] font-sans overflow-hidden antialiased;
+  }
+}
+
+@theme {
+  --color-zinc-950: #050505;
+}
+
+@keyframes gradientMove {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(5%, 5%) scale(1.1); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+.animate-glow {
+  animation: gradientMove 15s ease-in-out infinite alternate;
+}
